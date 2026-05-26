@@ -1,0 +1,10 @@
+# Voice Agent dependencies
+
+# LiveKit Agents framework + plugins
+livekit-agents>=0.8.0
+livekit-plugins-openai>=0.8.0       # LLM: GPT-4o
+livekit-plugins-elevenlabs>=0.8.0   # STT + TTS: ElevenLabs
+livekit-plugins-silero>=0.6.0       # VAD: voice activity detection
+
+# Environment variable loading
+python-dotenv>=1.0.0
